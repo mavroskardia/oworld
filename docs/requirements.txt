@@ -1,17 +1,7 @@
 Overworld Requirements
 
-Linux
+All platforms
 
-	Python	- http://www.python.org/
-	SDL		- http://www.libsdl.org/
-	Pygame	- http://www.pygame.org/
-
-Mac
-
-	Python	- http://www.pythonmac.org/packages/py24-fat/index.html
-	Pygame	- http://www.pythonmac.org/packages/py24-fat/index.html
-	PyObjC	- http://www.pythonmac.org/packages/py24-fat/index.html
-
-Windows
-
-	Pygame	- http://www.pygame.org/
+    Python 3.14    - https://www.python.org/
+    uv             - https://docs.astral.sh/uv/
+    pygame-ce      - https://github.com/pygame-community/pygame-ce
